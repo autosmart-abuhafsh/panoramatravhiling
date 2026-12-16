@@ -1,0 +1,8 @@
+{
+  "name": "Panorama Trip – Traveling Lancar Jaya",
+  "description": "Platform resmi wisata alam, paket Bromo, sewa Jeep, sepeda trail, hiking adventure, wisata kuliner, dan reservasi online Traveling Trip – Lancar Jaya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

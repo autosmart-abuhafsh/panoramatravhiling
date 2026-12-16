@@ -1,0 +1,434 @@
+{
+  "ADMIN": [
+    {
+      "ID_Admin": "ADM-001",
+      "Username": "adminroyan",
+      "Password_Hash": "scrypt$4fb7d92c4e5842e87bd1b8c8560a070a$b741a744c73f1b64db46d43abdcac5fb379dc49b4063a3dd5ae507a4092bbfbc24f5c237b6ecfd7f309fa41f92e3f537be9465e8a4103a7cfb3faf271e870242",
+      "Mfa_Hash": "scrypt$d61641d0aa1efeba5b0e8ca60c3230b5$b29399af060181de08c126c029b06f422adc7dd62203a8bee5c07094601f979331945bb16388e0fab0396ae5c7d953384922cd15264e8b72b420c68a9ced5b8d",
+      "Pin_Hash": "scrypt$e0fbd837e29e5f88bdbf8222301e92af$c3bf63935b595702d504255ba33919c29b30ced76ef72e3bca68c33a2089c127c805252c9514bce27b015b4a999102d427f743710044cb38840dd55e71129696",
+      "Nama_Admin": "Admin Royan (Panorama Trip)",
+      "Role": "Super Admin",
+      "Status": "Aktif",
+      "Created_At": "2026-12-16T11:37:42.617Z"
+    }
+  ],
+  "SETTINGS": [
+    {
+      "ID": "SET-001",
+      "Setting_Key": "business_name",
+      "Setting_Value": "Panorama Trip",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-002",
+      "Setting_Key": "tagline",
+      "Setting_Value": "Explore Nature. Enjoy The Journey.",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-003",
+      "Setting_Key": "logo_url",
+      "Setting_Value": "/src/assets/images/panoramatrip_logo_1797417847633.jpg",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-004",
+      "Setting_Key": "hero_image_url",
+      "Setting_Value": "/src/assets/images/hero_bromo_sunrise_1797411867938.jpg",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-005",
+      "Setting_Key": "hero_headline",
+      "Setting_Value": "Jelajahi Keindahan Alam, Ciptakan Pengalaman Perjalanan yang Tak Terlupakan.",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-006",
+      "Setting_Key": "hero_description",
+      "Setting_Value": "Layanan perjalanan wisata Bromo, sewa Jeep 4x4, sepeda trail, hiking adventure, dan wisata kuliner terorganisasi dengan reservasi online yang transparan.",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-007",
+      "Setting_Key": "about_profile",
+      "Setting_Value": "Panorama Trip (Traveling Trip – Lancar Jaya) menghadirkan layanan wisata alam, petualangan pegunungan, dan armada rental pilihan yang dikelola secara profesional untuk wisatawan lokal, keluarga, komunitas, maupun rombongan.",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-008",
+      "Setting_Key": "about_description",
+      "Setting_Value": "Setiap rencana perjalanan kami susun dengan mengutamakan kenyamanan, keamanan armada, ketepatan waktu, serta transparansi informasi fasilitas agar pelanggan menikmati perjalanan tanpa hambatan.",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-009",
+      "Setting_Key": "about_vision",
+      "Setting_Value": "Menjadi mitra perjalanan wisata alam dan petualangan paling terpercaya dengan standar pelayanan profesional dan pengalaman yang berkesan.",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-010",
+      "Setting_Key": "about_mission",
+      "Setting_Value": "Menyediakan paket wisata dan armada rental terawat | Memberikan proses pemesanan digital yang cepat dan jelas | Menjaga keamanan serta kenyamanan di setiap destinasi | Menghadirkan pelayanan ramah dan bonus cendera mata sesuai paket pilihan.",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-011",
+      "Setting_Key": "whatsapp_number",
+      "Setting_Value": "6280000000000",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-012",
+      "Setting_Key": "address",
+      "Setting_Value": "Alamat kantor & titik temu dapat diperbarui melalui Dashboard Admin.",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-013",
+      "Setting_Key": "email",
+      "Setting_Value": "info@panoramatrip.example",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-014",
+      "Setting_Key": "instagram_url",
+      "Setting_Value": "",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-015",
+      "Setting_Key": "facebook_url",
+      "Setting_Value": "",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-016",
+      "Setting_Key": "google_maps_url",
+      "Setting_Value": "",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-017",
+      "Setting_Key": "operating_hours",
+      "Setting_Value": "Senin – Minggu, 06.00 – 21.00 WIB (Jadwal dapat diatur di Admin)",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-018",
+      "Setting_Key": "brand_primary_color",
+      "Setting_Value": "#163A2B",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-019",
+      "Setting_Key": "brand_accent_color",
+      "Setting_Value": "#D96B27",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-020",
+      "Setting_Key": "footer_info",
+      "Setting_Value": "Layanan perjalanan wisata alam, Gunung Bromo, sewa Jeep, sepeda, trail, hiking, dan wisata kuliner.",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    },
+    {
+      "ID": "SET-021",
+      "Setting_Key": "gas_webapp_url",
+      "Setting_Value": "",
+      "Updated_At": "2026-12-16T11:37:42.617Z"
+    }
+  ],
+  "PACKAGES": [
+    {
+      "ID_Paket": "PKT-001",
+      "Nama_Paket": "Paket Wisata Bromo Sunrise Eksklusif",
+      "Kategori": "Paket Wisata Bromo",
+      "Deskripsi": "Perjalanan menikmati matahari terbit dari titik pandang terbaik kawasan Tengger, dilanjutkan eksplorasi Kawah Bromo, Pasir Berbisik, dan Bukit Teletubbies dengan Jeep 4x4 terawat.",
+      "Destinasi": "Penanjakan Sunrise Point, Lautan Pasir, Kawah Bromo, Pura Luhur Poten, Padang Savana",
+      "Harga": 450000,
+      "Durasi": "1 Hari (Midnight – Siang)",
+      "Kapasitas": "1 – 5 Orang / Jeep",
+      "Fasilitas": "Armada Jeep 4x4, Driver berpengalaman, Tiket masuk kawasan (sesuai konfirmasi), Dokumentasi standar",
+      "Include": "Jeep 4x4 PP dari meeting point | Driver & BBM | Parkir kawasan wisata | Air mineral",
+      "Exclude": "Pengeluaran pribadi | Sewa kuda di Kawah Bromo | Makan di luar kesepakatan",
+      "Bonus": "Cendera mata khas perjalanan sesuai paket yang dipilih",
+      "Image_URL": "/src/assets/images/hero_bromo_sunrise_1797411867938.jpg",
+      "Featured": true,
+      "Status": "Aktif",
+      "Created_At": "2026-12-16T11:37:42.618Z"
+    },
+    {
+      "ID_Paket": "PKT-002",
+      "Nama_Paket": "Paket Wisata Alam & Eksplorasi Savana",
+      "Kategori": "Paket Wisata Alam",
+      "Deskripsi": "Jelajahi lanskap pegunungan, jalur hutan pinus, serta perbukitan hijau Jawa Timur dengan ritme perjalanan santai dan spot fotografi alam terbaik.",
+      "Destinasi": "Padang Savana, Bukit Perbukitan Hijau, Jalur Hutan Pinus Pegunungan",
+      "Harga": 375000,
+      "Durasi": "1 Hari (06.00 – 16.00 WIB)",
+      "Kapasitas": "2 – 6 Orang",
+      "Fasilitas": "Transportasi lokal, Pemandu rute, Air mineral, Waktu eksplorasi fleksibel",
+      "Include": "Kendaraan operasional | Driver & pemandu rute | Air mineral | Parkir destinasi",
+      "Exclude": "Makan siang pribadi | Kebutuhan obat & perlengkapan pribadi",
+      "Bonus": "Cendera mata perjalanan sesuai ketentuan paket",
+      "Image_URL": "/src/assets/images/hiking_mountain_trail_1797411869676.jpg",
+      "Featured": true,
+      "Status": "Aktif",
+      "Created_At": "2026-12-16T11:37:42.618Z"
+    },
+    {
+      "ID_Paket": "PKT-003",
+      "Nama_Paket": "Paket Wisata Keluarga Nyaman",
+      "Kategori": "Paket Wisata Keluarga",
+      "Deskripsi": "Dirancang khusus untuk perjalanan keluarga lintas usia dengan jadwal yang tidak terburu-buru, kendaraan nyaman, serta persinggahan kuliner lokal yang ramah anak.",
+      "Destinasi": "Spot Panorama Bromo, Bukit Savana, Sentra Kuliner Pegunungan",
+      "Harga": 1650000,
+      "Durasi": "1 Hari (Private Family Trip)",
+      "Kapasitas": "4 – 5 Orang (1 Armada Privat)",
+      "Fasilitas": "Armada privat, Driver ramah keluarga, Fleksibilitas berhenti istirahat",
+      "Include": "1 Unit Jeep 4x4 Privat | Driver berpengalaman | BBM & parkir | Koordinasi titik jemput",
+      "Exclude": "Tiket masuk tambahan luar rute | Belanja oleh-oleh pribadi",
+      "Bonus": "Paket cendera mata keluarga sesuai paket pilihan",
+      "Image_URL": "/src/assets/images/jeep_bromo_adventure_1797411872060.jpg",
+      "Featured": true,
+      "Status": "Aktif",
+      "Created_At": "2026-12-16T11:37:42.618Z"
+    },
+    {
+      "ID_Paket": "PKT-004",
+      "Nama_Paket": "Paket Wisata Rombongan & Komunitas",
+      "Kategori": "Paket Wisata Rombongan",
+      "Deskripsi": "Koordinasi perjalanan terpadu untuk rombongan kantor, komunitas traveling, atau gathering dengan konvoi armada Jeep dan pengaturan jadwal terstruktur.",
+      "Destinasi": "Sunrise Viewpoint, Lautan Pasir, Padang Savana, Area Gathering",
+      "Harga": 390000,
+      "Durasi": "1 – 2 Hari (Fleksibel)",
+      "Kapasitas": "Minimal 10 Orang",
+      "Fasilitas": "Koordinator lapangan, Multi-unit Jeep 4x4, Pengaturan itinerary grup",
+      "Include": "Armada Jeep sesuai jumlah peserta | Koordinator perjalanan | BBM & driver",
+      "Exclude": "Akomodasi tambahan di luar penawaran | Konsumsi khusus permintaan tambahan",
+      "Bonus": "Cendera mata rombongan sesuai jumlah peserta dan paket",
+      "Image_URL": "/src/assets/images/cycling_highland_nature_1797411868406.jpg",
+      "Featured": false,
+      "Status": "Aktif",
+      "Created_At": "2026-12-16T11:37:42.618Z"
+    },
+    {
+      "ID_Paket": "PKT-005",
+      "Nama_Paket": "Paket Wisata Custom (Rute Sesuai Permintaan)",
+      "Kategori": "Paket Wisata Custom",
+      "Deskripsi": "Susun sendiri kombinasi destinasi Bromo, hiking, sewa sepeda trail, hingga wisata kuliner sesuai durasi dan anggaran perjalanan Anda. Harga dikonfirmasi resmi oleh admin.",
+      "Destinasi": "Menyesuaikan permintaan pelanggan (Bromo, Pegunungan, Kuliner, Adventure)",
+      "Harga": 0,
+      "Durasi": "Menyesuaikan Rencana Perjalanan",
+      "Kapasitas": "Fleksibel (Individu / Keluarga / Grup)",
+      "Fasilitas": "Konsultasi itinerary penuh bersama tim Traveling Trip – Lancar Jaya",
+      "Include": "Penyusunan rute personal | Estimasi biaya transparan dari admin",
+      "Exclude": "Menyesuaikan kesepakatan paket custom",
+      "Bonus": "Cendera mata sesuai kesepakatan paket custom",
+      "Image_URL": "/src/assets/images/trail_bike_adventure_1797411870922.jpg",
+      "Featured": false,
+      "Status": "Aktif",
+      "Created_At": "2026-12-16T11:37:42.618Z"
+    }
+  ],
+  "RENTAL": [
+    {
+      "ID_Rental": "RNT-001",
+      "Nama_Produk": "Jeep Hardtop 4x4 Bromo (Plus Driver)",
+      "Kategori": "Jeep Bromo",
+      "Deskripsi": "Armada Toyota Land Cruiser Hardtop 4x4 terawat khusus medan pasir dan tanjakan kawasan Gunung Bromo, dikemudikan driver lokal berpengalaman.",
+      "Spesifikasi": "Penggerak 4x4, Suspensi medan pegunungan, Kapasitas nyaman 5 penumpang",
+      "Fasilitas": "Driver lokal profesional | BBM rute standar | P3K dasar | Penjemputan meeting point",
+      "Harga": 650000,
+      "Durasi": "Per Trip (Sunrise – 4 Spot Utama)",
+      "Kapasitas": "Maksimal 5 Penumpang",
+      "Jumlah_Unit": 6,
+      "Image_URL": "/src/assets/images/jeep_bromo_adventure_1797411872060.jpg",
+      "Status": "Aktif"
+    },
+    {
+      "ID_Rental": "RNT-002",
+      "Nama_Produk": "Sepeda Gunung Touring (MTB Highland)",
+      "Kategori": "Sepeda",
+      "Deskripsi": "Sepeda gunung ringan dengan rem cakram hidrolik dan transmisi multi-speed untuk menyusuri jalur perdesaan, perbukitan, dan udara sejuk pegunungan.",
+      "Spesifikasi": "Frame Alloy, Rem Cakram, Ban segala medan, Helm keselamatan termasuk",
+      "Fasilitas": "Unit sepeda siap pakai | Helm pengaman | Pompa & perlengkapan darurat standar",
+      "Harga": 150000,
+      "Durasi": "Per Hari (Maks. 8 Jam)",
+      "Kapasitas": "1 Orang / Unit",
+      "Jumlah_Unit": 10,
+      "Image_URL": "/src/assets/images/cycling_highland_nature_1797411868406.jpg",
+      "Status": "Aktif"
+    },
+    {
+      "ID_Rental": "RNT-003",
+      "Nama_Produk": "Sepeda Trail Off-Road 150cc",
+      "Kategori": "Sepeda Trail",
+      "Deskripsi": "Motor trail tangguh untuk menjelajah jalur tanah, padang savana, dan trek petualangan pegunungan bersama komunitas maupun perjalanan mandiri.",
+      "Spesifikasi": "Mesin 150cc 4-Tak, Ban pacul off-road, Suspensi panjang, Perawatan berkala",
+      "Fasilitas": "Unit motor trail terawat | Helm trail | Sarung tangan standar (sesuai stok)",
+      "Harga": 300000,
+      "Durasi": "Per Hari (07.00 – 17.00 WIB)",
+      "Kapasitas": "1 Pengendara / Unit",
+      "Jumlah_Unit": 8,
+      "Image_URL": "/src/assets/images/trail_bike_adventure_1797411870922.jpg",
+      "Status": "Aktif"
+    }
+  ],
+  "ADVENTURE": [
+    {
+      "ID_Adventure": "ADV-001",
+      "Nama_Aktivitas": "Hiking Jalur Hutan Pinus & Punggung Bukit",
+      "Lokasi": "Kawasan Pegunungan Jawa Timur (Titik temu dikonfirmasi admin)",
+      "Deskripsi": "Pendakian santai menyusuri jalur hutan pinus berudara sejuk menuju punggung bukit dengan panorama lembah dan kabut pagi.",
+      "Durasi": "4 – 5 Jam (Pulang Pergi)",
+      "Harga": 250000,
+      "Tingkat_Kesulitan": "Pemula",
+      "Fasilitas": "Pemandu jalur lokal | Briefing keselamatan | Air mineral | P3K dasar",
+      "Persyaratan": "Kondisi fisik sehat | Menggunakan sepatu trekking/outdoor | Membawa jaket hangat",
+      "Image_URL": "/src/assets/images/hiking_mountain_trail_1797411869676.jpg",
+      "Status": "Aktif"
+    },
+    {
+      "ID_Adventure": "ADV-002",
+      "Nama_Aktivitas": "Trail Adventure Eksplorasi Savana & Kaldera",
+      "Lokasi": "Jalur Off-Road Savana & Perbukitan Tengger",
+      "Deskripsi": "Petualangan lintas alam menggunakan sepeda trail melewati jalur berpasir, jalan setapak savana, dan tanjakan panorama pegunungan.",
+      "Durasi": "5 – 6 Jam",
+      "Harga": 475000,
+      "Tingkat_Kesulitan": "Menengah",
+      "Fasilitas": "Unit sepeda trail 150cc | Pemandu rute (leader) | Perlengkapan keselamatan dasar",
+      "Persyaratan": "Mampu mengendarai motor kopling/trail | Usia minimal 17 tahun | Mematuhi arahan leader",
+      "Image_URL": "/src/assets/images/trail_bike_adventure_1797411870922.jpg",
+      "Status": "Aktif"
+    },
+    {
+      "ID_Adventure": "ADV-003",
+      "Nama_Aktivitas": "Highland Cycling Scenic Route",
+      "Lokasi": "Jalur Perbukitan & Terasering Pegunungan",
+      "Deskripsi": "Bersepeda pagi melintasi jalan berliku berpanorama terasering hijau dan pemandangan gunung dengan ritme perjalanan yang dapat disesuaikan.",
+      "Durasi": "3 – 4 Jam",
+      "Harga": 225000,
+      "Tingkat_Kesulitan": "Pemula",
+      "Fasilitas": "Sepeda MTB siap pakai | Helm | Pemandu rute | Istirahat titik panorama",
+      "Persyaratan": "Bisa bersepeda dengan baik | Pakaian olahraga nyaman | Kondisi fisik bugar",
+      "Image_URL": "/src/assets/images/cycling_highland_nature_1797411868406.jpg",
+      "Status": "Aktif"
+    }
+  ],
+  "CULINARY": [
+    {
+      "ID_Culinary": "CUL-001",
+      "Nama_Destinasi": "Wisata Kuliner Hangat Khas Pegunungan",
+      "Lokasi": "Kawasan Wisata Dataran Tinggi Jawa Timur",
+      "Deskripsi": "Menikmati hidangan tradisional berkuah hangat, sajian bakar khas daerah, dan minuman rempah setelah menjelajah udara dingin pegunungan.",
+      "Rekomendasi_Menu": "Rawon hangat, Soto khas Jawa Timur, Sate lokal, Wedang jahe & kopi pegunungan",
+      "Estimasi_Harga": 120000,
+      "Image_URL": "/src/assets/images/culinary_east_java_1797411870891.jpg",
+      "Status": "Aktif"
+    },
+    {
+      "ID_Culinary": "CUL-002",
+      "Nama_Destinasi": "Rute Kuliner Tradisional & Oleh-Oleh Lokal",
+      "Lokasi": "Sentra Kuliner & Pasar Tradisional Pilihan",
+      "Deskripsi": "Perjalanan santai mencicipi jajanan pasar autentik, hidangan rumahan lokal, sekaligus singgah di pusat oleh-oleh khas daerah bersama pemandu.",
+      "Rekomendasi_Menu": "Hidangan tradisional rumahan, Jajanan khas daerah, Kopi lokal seduh hangat",
+      "Estimasi_Harga": 0,
+      "Image_URL": "/src/assets/images/culinary_east_java_1797411870891.jpg",
+      "Status": "Aktif"
+    }
+  ],
+  "BOOKINGS": [
+    {
+      "ID_Booking": "BKG-1797427487547-115",
+      "Kode_Booking": "TT-LJ-20261216-0001",
+      "Tanggal_Booking": "2026-12-16T13:24:47.546Z",
+      "Nama_Pelanggan": "Sinta Dewi",
+      "WhatsApp": "6281234567891",
+      "Email": "sinta@example.com",
+      "ID_Produk": "PKT-001",
+      "Nama_Produk": "Paket Wisata Bromo Sunrise Eksklusif",
+      "Kategori": "Paket Wisata",
+      "Sub_Kategori": "Paket Wisata Bromo",
+      "Tanggal_Perjalanan": "2026-12-28",
+      "Jumlah_Peserta": 2,
+      "Kuantitas": 1,
+      "Harga": 450000,
+      "Total": 450000,
+      "Permintaan_Khusus": "",
+      "Catatan": "",
+      "Status_Booking": "Pending",
+      "Status_Pembayaran": "Unpaid",
+      "Updated_At": "2026-12-16T13:24:47.546Z"
+    }
+  ],
+  "CUSTOMERS": [
+    {
+      "ID_Customer": "CST-0001",
+      "Nama": "Sinta Dewi",
+      "WhatsApp": "6281234567891",
+      "Email": "sinta@example.com",
+      "Total_Booking": 1,
+      "Total_Transaksi": 450000,
+      "Last_Booking": "2026-12-16T13:24:47.546Z"
+    }
+  ],
+  "GALLERY": [
+    {
+      "ID_Gallery": "GAL-001",
+      "Judul": "Golden Sunrise Kaldera Bromo",
+      "Kategori": "Panorama Bromo",
+      "Deskripsi": "Hamparan lautan awan pagi menyelimuti kaldera dengan cahaya matahari terbit keemasan.",
+      "Image_URL": "/src/assets/images/hero_bromo_sunrise_1797411867938.jpg",
+      "Urutan": 1,
+      "Status": "Aktif"
+    },
+    {
+      "ID_Gallery": "GAL-002",
+      "Judul": "Armada Jeep 4x4 di Lautan Pasir",
+      "Kategori": "Jeep Adventure",
+      "Deskripsi": "Eksplorasi medan pasir vulkanik bersama armada Jeep 4x4 terawat dan driver berpengalaman.",
+      "Image_URL": "/src/assets/images/jeep_bromo_adventure_1797411872060.jpg",
+      "Urutan": 2,
+      "Status": "Aktif"
+    },
+    {
+      "ID_Gallery": "GAL-003",
+      "Judul": "Jalur Hiking Hutan Pinus Pagi",
+      "Kategori": "Hiking",
+      "Deskripsi": "Langkah pagi menembus kabut tipis dan sinar matahari di sela pepohonan pinus pegunungan.",
+      "Image_URL": "/src/assets/images/hiking_mountain_trail_1797411869676.jpg",
+      "Urutan": 3,
+      "Status": "Aktif"
+    },
+    {
+      "ID_Gallery": "GAL-004",
+      "Judul": "Lintasan Sepeda Trail Savana",
+      "Kategori": "Aktivitas Wisata",
+      "Deskripsi": "Petualangan motor trail melintasi punggung bukit hijau dengan latar pegunungan berkabut.",
+      "Image_URL": "/src/assets/images/trail_bike_adventure_1797411870922.jpg",
+      "Urutan": 4,
+      "Status": "Aktif"
+    },
+    {
+      "ID_Gallery": "GAL-005",
+      "Judul": "Bersepeda Menyusuri Lembah Hijau",
+      "Kategori": "Cycling",
+      "Deskripsi": "Rute bersepeda pegunungan dengan pemandangan terasering yang tenang dan udara segar.",
+      "Image_URL": "/src/assets/images/cycling_highland_nature_1797411868406.jpg",
+      "Urutan": 5,
+      "Status": "Aktif"
+    },
+    {
+      "ID_Gallery": "GAL-006",
+      "Judul": "Sajian Kuliner Tradisional Pegunungan",
+      "Kategori": "Kuliner",
+      "Deskripsi": "Hidangan hangat autentik Jawa Timur yang melengkapi setiap perjalanan wisata alam.",
+      "Image_URL": "/src/assets/images/culinary_east_java_1797411870891.jpg",
+      "Urutan": 6,
+      "Status": "Aktif"
+    }
+  ],
+  "TESTIMONIALS": []
+}

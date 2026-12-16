@@ -1,0 +1,393 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root {
+  --brand-primary: #163a2b;
+  --brand-primary-hover: #102c20;
+  --brand-accent: #d96b27;
+  --brand-accent-hover: #bf5a1c;
+  --brand-dark: #141917;
+  --brand-sand: #efe9df;
+  --brand-canvas: #faf9f6;
+}
+
+.dark {
+  --brand-dark: #f2f5f3;
+  --brand-sand: #19221e;
+  --brand-canvas: #0d1210;
+}
+
+html,
+body {
+  font-family: var(--font-sans);
+  background-color: var(--brand-canvas);
+  color: var(--brand-dark);
+  overflow-x: clip;
+  max-width: 100%;
+  -webkit-text-size-adjust: 100%;
+  transition: background-color 220ms ease, color 220ms ease;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Clean horizontal scrollbar suppression for mobile category filter rails */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* ==================== LIVING MOUNTAIN SMOKE & ATMOSPHERE ANIMATIONS ==================== */
+/* Strictly compositor-only (transform + opacity) for silky 60fps performance */
+
+@keyframes smokeRiseA {
+  0% {
+    transform: translate3d(-4%, 14%, 0) scale(0.92) rotate(-2deg);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.46;
+  }
+  65% {
+    opacity: 0.34;
+  }
+  100% {
+    transform: translate3d(14%, -28%, 0) scale(1.38) rotate(5deg);
+    opacity: 0;
+  }
+}
+
+@keyframes smokeRiseB {
+  0% {
+    transform: translate3d(6%, 18%, 0) scale(0.88) rotate(2deg);
+    opacity: 0;
+  }
+  22% {
+    opacity: 0.38;
+  }
+  70% {
+    opacity: 0.28;
+  }
+  100% {
+    transform: translate3d(-12%, -32%, 0) scale(1.45) rotate(-6deg);
+    opacity: 0;
+  }
+}
+
+@keyframes mistDriftHorizontal {
+  0% {
+    transform: translate3d(-8%, 0, 0) scaleX(1.04);
+    opacity: 0.24;
+  }
+  50% {
+    transform: translate3d(8%, -3%, 0) scaleX(1.1);
+    opacity: 0.42;
+  }
+  100% {
+    transform: translate3d(-8%, 0, 0) scaleX(1.04);
+    opacity: 0.24;
+  }
+}
+
+@keyframes emberFloat {
+  0% {
+    transform: translate3d(0, 18px, 0) scale(0.85);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.65;
+  }
+  80% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translate3d(28px, -110px, 0) scale(1.15);
+    opacity: 0;
+  }
+}
+
+@keyframes ambientDriftSlow {
+  0% {
+    transform: translate3d(-6%, -2%, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(6%, 3%, 0) scale(1.08);
+  }
+  100% {
+    transform: translate3d(-6%, -2%, 0) scale(1);
+  }
+}
+
+/* ==================== CINEMATIC PANORAMA TRIP SPLASH LOADER ==================== */
+
+@keyframes splashProgressFill {
+  0% {
+    transform: scaleX(0);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes splashOrbitCW {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes splashOrbitCCW {
+  0% {
+    transform: rotate(360deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes splashPulseGlow {
+  0%,
+  100% {
+    transform: scale(0.95);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.12);
+    opacity: 0.85;
+  }
+}
+
+@keyframes splashLogoEntrance {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 26px, 0) scale(0.76);
+  }
+  65% {
+    opacity: 1;
+    transform: translate3d(0, -4px, 0) scale(1.04);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes splashLogoFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -6px, 0);
+  }
+}
+
+@keyframes splashSheenSweep {
+  0% {
+    transform: translate3d(-150%, 0, 0) skewX(-22deg);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.85;
+  }
+  70% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translate3d(240%, 0, 0) skewX(-22deg);
+    opacity: 0;
+  }
+}
+
+@keyframes splashTitleReveal {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+    letter-spacing: 0.14em;
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+    letter-spacing: -0.02em;
+  }
+}
+
+@keyframes splashFadeUp {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 12px, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes splashRidgeDraw {
+  0% {
+    stroke-dashoffset: 960;
+    opacity: 0.25;
+  }
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0.9;
+  }
+}
+
+@keyframes splashSunRise {
+  0% {
+    transform: translate3d(0, 42px, 0) scale(0.75);
+    opacity: 0;
+  }
+  100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 1;
+  }
+}
+
+.animate-smoke-a {
+  animation: smokeRiseA 18s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-smoke-b {
+  animation: smokeRiseB 24s ease-in-out infinite;
+  animation-delay: -9s;
+  will-change: transform, opacity;
+}
+
+.animate-smoke-c {
+  animation: smokeRiseA 30s ease-in-out infinite;
+  animation-delay: -16s;
+  will-change: transform, opacity;
+}
+
+.animate-mist-drift {
+  animation: mistDriftHorizontal 22s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-ambient-slow {
+  animation: ambientDriftSlow 28s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-ember {
+  animation: emberFloat 11s ease-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-splash-orbit-cw {
+  animation: splashOrbitCW 14s linear infinite;
+  will-change: transform;
+}
+
+.animate-splash-orbit-ccw {
+  animation: splashOrbitCCW 10s linear infinite;
+  will-change: transform;
+}
+
+.animate-splash-glow {
+  animation: splashPulseGlow 3.2s ease-in-out infinite;
+  will-change: transform, opacity;
+}
+
+.animate-splash-logo {
+  animation:
+    splashLogoEntrance 950ms cubic-bezier(0.16, 1, 0.3, 1) forwards,
+    splashLogoFloat 3.6s ease-in-out 950ms infinite;
+  will-change: transform, opacity;
+}
+
+.animate-splash-sheen {
+  animation: splashSheenSweep 2.4s cubic-bezier(0.22, 1, 0.36, 1) 700ms infinite;
+  will-change: transform, opacity;
+}
+
+.animate-splash-title {
+  opacity: 0;
+  animation: splashTitleReveal 900ms cubic-bezier(0.16, 1, 0.3, 1) 360ms forwards;
+  will-change: transform, opacity;
+}
+
+.animate-splash-tagline {
+  opacity: 0;
+  animation: splashFadeUp 750ms cubic-bezier(0.16, 1, 0.3, 1) 720ms forwards;
+  will-change: transform, opacity;
+}
+
+.animate-splash-ridge {
+  stroke-dasharray: 960;
+  stroke-dashoffset: 960;
+  animation: splashRidgeDraw 2.6s cubic-bezier(0.22, 1, 0.36, 1) 180ms forwards;
+}
+
+.animate-splash-sun {
+  animation: splashSunRise 1.8s cubic-bezier(0.16, 1, 0.3, 1) 120ms forwards;
+  will-change: transform, opacity;
+}
+
+.animate-splash-bar {
+  transform-origin: left center;
+  animation: splashProgressFill 4.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* Scroll-alive reveal classes (zero-latency fallback if observer inactive) */
+.scroll-reveal {
+  opacity: 0;
+  transform: translate3d(0, 26px, 0);
+  transition:
+    opacity 680ms cubic-bezier(0.16, 1, 0.3, 1),
+    transform 680ms cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, opacity;
+}
+
+.scroll-reveal.is-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
